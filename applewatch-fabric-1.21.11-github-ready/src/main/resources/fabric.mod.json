@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "applewatch",
+  "version": "${version}",
+  "name": "Apple Watch",
+  "description": "Craft an Apple Watch and right-click it to open a smartwatch with clock, fitness rings, GPS compass, stopwatch and environment sensors.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.applewatch.AppleWatchMod"],
+    "client": ["com.applewatch.client.AppleWatchClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
